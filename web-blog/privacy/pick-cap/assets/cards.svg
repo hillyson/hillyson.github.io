@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 260">
+  <defs>
+    <filter id="lift" x="-45%" y="-30%" width="190%" height="180%">
+      <feDropShadow dx="-1" dy="8" stdDeviation="6" flood-color="#44361e" flood-opacity=".15"/>
+    </filter>
+    <path id="spark" d="M0-14C1-5 4-2 12 0 4 2 1 5 0 14-1 5-4 2-12 0-4-2-1-5 0-14Z"/>
+    <path id="two" d="M-25-13C-25-44 24-44 24-15Q24-2 5 10L-24 31V34H26"/>
+    <path id="five" d="M22-33H-19L-22-2C-11-10 24-14 24 13 24 41-15 42-24 25"/>
+    <path id="eight" d="M0 0C-27 0-27-35 0-35S27 0 0 0C-32 0-32 36 0 36S32 0 0 0"/>
+    <g id="face" fill="none" stroke="currentColor">
+      <rect x="-57" y="-80" width="114" height="160" rx="11" opacity=".55"/>
+      <use href="#spark" transform="translate(-43 -63) scale(.55)" fill="currentColor" stroke="none"/>
+      <use href="#spark" transform="translate(43 63) scale(.55)" fill="currentColor" stroke="none"/>
+    </g>
+  </defs>
+  <g fill="none" stroke="#7ca696" stroke-width="1.8" stroke-dasharray="3 7" stroke-linecap="round">
+    <path d="M18 162Q-4 113 90 100M333 101C431 78 425 166 345 181"/>
+  </g>
+  <g transform="translate(117 142) rotate(-21)" filter="url(#lift)">
+    <rect x="-64" y="-83" width="128" height="174" rx="17" fill="#bd5635"/>
+    <rect x="-64" y="-87" width="128" height="174" rx="17" fill="#ec7847"/>
+    <use href="#face" color="#fff4d9"/>
+    <use href="#two" fill="none" stroke="#fff4d9" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(210 113) rotate(-4)" filter="url(#lift)">
+    <rect x="-64" y="-83" width="128" height="174" rx="17" fill="#d9c8a3"/>
+    <rect x="-64" y="-87" width="128" height="174" rx="17" fill="#fffbee" stroke="#e5d7b9"/>
+    <use href="#face" color="#b38740"/>
+    <use href="#five" fill="none" stroke="#194f47" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(307 140) rotate(16)" filter="url(#lift)">
+    <rect x="-64" y="-83" width="128" height="174" rx="17" fill="#0c443e"/>
+    <rect x="-64" y="-87" width="128" height="174" rx="17" fill="#19675a"/>
+    <use href="#face" color="#ffdf90"/>
+    <use href="#eight" fill="none" stroke="#fff5d9" stroke-width="14"/>
+  </g>
+  <use href="#spark" transform="translate(61 44) scale(1.4)" fill="#e9a532"/>
+  <use href="#spark" transform="translate(83 27) scale(.55)" fill="#e9a532"/>
+  <use href="#spark" transform="translate(361 32) scale(.78)" fill="#ec7847"/>
+  <use href="#spark" transform="translate(384 199) scale(1.15)" fill="#e9a532"/>
+  <circle cx="31" cy="197" r="4" fill="#19675a"/>
+  <circle cx="315" cy="18" r="3.5" fill="#19675a"/>
+</svg>
