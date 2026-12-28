@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 340" fill="none">
+  <defs>
+    <pattern id="paper" width="17" height="17" patternUnits="userSpaceOnUse">
+      <rect width="17" height="17" fill="#f3e1c6"/>
+      <path d="M0 17V0H17" stroke="#d8bfa1" stroke-width="1.3"/>
+    </pattern>
+    <linearGradient id="blush" x1=".25" x2=".82" y1="0" y2="1">
+      <stop stop-color="#f8d5de"/><stop offset="1" stop-color="#b25f8e"/>
+    </linearGradient>
+    <linearGradient id="rim" x1=".08" y1="0" x2=".9" y2="1">
+      <stop stop-color="#9b634b"/><stop offset=".24" stop-color="#fff2d7"/>
+      <stop offset=".51" stop-color="#c79866"/><stop offset=".77" stop-color="#ffe8bc"/>
+      <stop offset="1" stop-color="#ab594b"/>
+    </linearGradient>
+    <path id="outline" d="M0-115-44-63-75-18-89 26-81 63-59 90-30 105 0 110 30 105 59 90 81 63 89 26 75-18 44-63Z"/>
+    <circle id="node" r="4.2" fill="#fffaf4" stroke="#84385d" stroke-width="2.6"/>
+    <path id="drop" d="M0-119C-24-85-93-29-93 23a93 93 0 0 0 186 0C93-29 24-85 0-119Z"/>
+    <clipPath id="opening"><use href="#drop" transform="translate(0 5) scale(.86)"/></clipPath>
+    <path id="petal" d="M0 1C-16-16-17-49-3-55 11-62 21-26 0 1Z"/>
+    <g id="flower">
+      <g fill="#ffe2bc">
+        <use href="#petal" transform="rotate(22.5)"/><use href="#petal" transform="rotate(67.5)"/>
+        <use href="#petal" transform="rotate(112.5)"/><use href="#petal" transform="rotate(157.5)"/>
+        <use href="#petal" transform="rotate(202.5)"/><use href="#petal" transform="rotate(247.5)"/>
+        <use href="#petal" transform="rotate(292.5)"/><use href="#petal" transform="rotate(337.5)"/>
+      </g>
+      <g fill="#fff8e5">
+        <use href="#petal"/><use href="#petal" transform="rotate(45)"/>
+        <use href="#petal" transform="rotate(90)"/><use href="#petal" transform="rotate(135)"/>
+        <use href="#petal" transform="rotate(180)"/><use href="#petal" transform="rotate(225)"/>
+        <use href="#petal" transform="rotate(270)"/><use href="#petal" transform="rotate(315)"/>
+      </g>
+      <circle r="17" fill="#883c5b"/><circle r="12" fill="#ffda94"/>
+      <path d="M-5 0 0-6 5 0 0 6Z" fill="#ffac57"/>
+    </g>
+  </defs>
+  <g fill="#f4d9ac">
+    <path d="m62 71 3 13 11 3-11 3-3 13-3-13-11-3 11-3Z"/>
+    <path d="m37 137 2 7 6 2-6 2-2 7-2-7-6-2 6-2Z"/>
+    <circle cx="90" cy="117" r="2.4"/>
+    <circle cx="166" cy="31" r="2.5"/>
+    <circle cx="442" cy="303" r="3"/>
+  </g>
+  <!-- Tracing on a gridded work surface. Decorative, not a scale reference. -->
+  <g transform="translate(327 164) rotate(9)">
+    <rect x="-119" y="-130" width="250" height="280" rx="17" fill="#492645" opacity=".09"/>
+    <rect x="-125" y="-140" width="250" height="280" rx="17" fill="url(#paper)" stroke="#c9baa7"/>
+    <use href="#outline" transform="translate(3 5)" fill="#7a584d" opacity=".18"/>
+    <use href="#outline" fill="#fff9e8" stroke="#84385d" stroke-width="2.6" stroke-linejoin="round"/>
+    <use href="#outline" transform="translate(0 10) scale(.74)" stroke="#492645" stroke-width="3" stroke-dasharray="7 5" stroke-linejoin="round"/>
+    <use href="#node" y="-115"/><use href="#node" x="-44" y="-63"/>
+    <use href="#node" x="-75" y="-18"/><use href="#node" x="-89" y="26"/>
+    <use href="#node" x="-81" y="63"/><use href="#node" x="-59" y="90"/>
+    <use href="#node" x="-30" y="105"/><use href="#node" y="110"/>
+    <use href="#node" x="30" y="105"/><use href="#node" x="59" y="90"/>
+    <use href="#node" x="81" y="63"/><use href="#node" x="89" y="26"/>
+    <use href="#node" x="75" y="-18"/><use href="#node" x="44" y="-63"/>
+  </g>
+  <!-- A botanical paper cut framed by a rose-gold pendant. -->
+  <g transform="translate(157 191) rotate(-12)">
+    <use href="#drop" transform="translate(5 10)" fill="#230e20" opacity=".32"/>
+    <ellipse cy="-126" rx="12" ry="17" stroke="#844854" stroke-width="10"/>
+    <ellipse cy="-126" rx="12" ry="17" stroke="url(#rim)" stroke-width="7"/>
+    <use href="#drop" transform="translate(0 3)" fill="#a05855" stroke="#844854" stroke-width="3"/>
+    <use href="#drop" fill="url(#rim)" stroke="#844854" stroke-width="2"/>
+    <use href="#drop" transform="translate(0 2) scale(.94)" stroke="#9c5652" stroke-width="2.5" stroke-dasharray="1 6" stroke-linecap="round"/>
+    <use href="#drop" transform="translate(0 5) scale(.86)" stroke="#7c4351" stroke-width="5"/>
+    <g clip-path="url(#opening)">
+      <rect x="-85" y="-100" width="170" height="216" fill="url(#blush)"/>
+      <path d="M-3 116Q21 80-6 4M7 80Q27 55 58 40M5 91Q-33 84-46 64" stroke="#512542" stroke-width="5"/>
+      <path fill="#512542" d="M8 78Q35 64 59 79 39 102 8 78ZM5 61Q-21 66-57 26-11 24 5 61ZM22 63Q12 38 37 24 43 49 22 63ZM-14 87Q-43 98-69 74-47 65-14 87Z"/>
+      <use href="#flower" transform="translate(-7 -8) rotate(14) scale(.83)"/>
+      <use href="#flower" transform="translate(53 40) rotate(-5) scale(.38)"/>
+      <path d="M-54 3v14m-7-7h14M35-14v10m-5-5h10" stroke="#fff9e8" stroke-width="2.3" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>
