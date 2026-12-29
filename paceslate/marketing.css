@@ -1,0 +1,37 @@
+/* Product pages only. Shared type, links and focus outlines come from style.css. */
+.intro,.steps,.plans {
+  display:grid;
+  grid-template-columns:minmax(0,1.04fr) minmax(0,1fr);
+  column-gap:clamp(2rem,6vw,5rem);
+}
+.intro {align-items:center;row-gap:2rem;padding:clamp(2rem,6vw,4.8rem) 0}
+.intro > *, .steps > *, .plans > *, header > *, nav a {min-width:0}
+.label,figcaption,li strong {font-size:.84rem;font-weight:750;letter-spacing:.035em}
+.label,li strong {color:var(--rust)}
+h1 {margin:.65rem 0 1rem;line-height:1.12}
+:lang(zh-Hans) h1 {font-size:clamp(1.8rem,4.4vw,2.9rem);line-height:1.28}
+.lead {font-size:1.06rem}
+.guide,.plans a {display:inline-flex;min-height:44px;max-width:100%;align-items:center;gap:.7rem;margin-top:1rem;font-weight:650}
+.guide {color:#fff;background:var(--ink);border-radius:.45rem;padding:.65rem 1rem}
+figure {margin:0;background:var(--ink);border-radius:1.15rem;padding:clamp(1rem,3vw,1.7rem)}
+figcaption {color:#f9b16b;margin-bottom:1rem}
+li {border-radius:.5rem;padding:.9rem 1.1rem;background:#fbfaf5;color:var(--ink);line-height:1.45}
+li + li {margin-top:.65rem}
+li:nth-child(2) {background:#fce8d5}
+li strong {display:block;margin-bottom:.22rem}
+.steps,.plans {border-top:2px solid var(--ink)}
+.steps section {padding:2rem 0;border-top:0}
+.steps h2 {margin-top:.4rem}
+.plans {padding:2rem 0 1rem}
+.skip {z-index:1;max-width:calc(100% - 2rem)}
+@media(max-width:50rem) {
+  .intro,.steps,.plans {grid-template-columns:minmax(0,1fr)}
+  .steps section + section {border-top:1px solid var(--rule)}
+  .steps section,.plans {padding:1.5rem 0}
+  .intro {padding-top:1.75rem}
+}
+@media(max-width:32rem) {
+  header nav {gap:.45rem .85rem}
+  .lead {font-size:1rem}
+  li {padding:.8rem}
+}
